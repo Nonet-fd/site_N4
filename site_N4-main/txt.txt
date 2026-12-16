@@ -1,0 +1,73 @@
+@media (width: 320px){
+
+    img{
+        max-width: 100%;
+        height: auto;
+    }
+
+    .media_menu{
+    display: flex;
+    width: 24px;
+    height: 24px;
+    }
+    
+    .media_menu_bg{
+        width: 48px;
+        height: 48px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #3B9254;
+        border-radius: 10px;
+    }
+
+    .media_menu_bg:active{
+        background-color: #2A7941;
+    }
+
+    body{
+        width: 320px;
+        height: auto;
+    }
+
+    main{
+        width: 320px;
+        height: auto;
+        display: flex;
+        justify-content: center;
+    }
+
+    .mover{
+        width: 288px;
+        height: auto;
+    }
+
+    .first_sections{
+        width: 100%;
+        height: auto;
+    }
+
+    header{
+        width: auto;
+        height: auto;
+        display: flex;
+        gap: 100px;
+    }
+
+    header img{
+        width: 140px;
+        height: 48px;
+    }
+
+    .nav_header{
+        display: none;
+    }
+
+    .header_div_for_move{
+        display: none;
+    }
+
+    .reservation_large_primary_green{
+        display: none;
+    }
+}
